@@ -74,3 +74,16 @@ Because remote forest traps operate off-grid with strict energy budgets and inte
 |    (Out-of-scope IoT team)           (Triggered only if c_t != c_{t-1})  (conf=0.45/0.50, IoU=0.45)|
 |                                                                                                   |
 +---------------------------------------------------------------------------------------------------+
+
+....
+
+@mastersthesis{souhail2026pine,
+  author       = {Souhail, Sara},
+  title        = {Edge-Oriented Lightweight Detection and Counting of the Pine Processionary Moth},
+  school       = {Faculty of Applied Sciences, Nador, Mohammed Premier University, Oujda},
+  year         = {2026},
+  month        = {December},
+  type         = {Master's Thesis (MIATE)},
+  address      = {Nador, Morocco},
+  note         = {Conducted at Harmony Technology, Rabat, in collaboration with ANEF}
+}
